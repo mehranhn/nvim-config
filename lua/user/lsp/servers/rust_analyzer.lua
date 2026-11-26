@@ -28,7 +28,7 @@ M.settings = {
         procMacro = {
             enable = true,
             attributes = {
-                enable = true
+                enable = true,
             },
             --[[ ignored = { ]]
             --[[     ["async_trait"] = {"async_trait"}, ]]
@@ -39,25 +39,25 @@ M.settings = {
             location = "above_name",
             references = {
                 adt = {
-                    enable = true
+                    enable = true,
                 },
                 method = {
-                    enable = true
+                    enable = true,
                 },
                 trait = {
-                    enable = true
+                    enable = true,
                 },
             },
         },
-    }
+    },
 }
 
 M.setup = function()
-    require('lspconfig').rust_analyzer.setup {
+    require("lspconfig").rust_analyzer.setup({
         on_attach = M.on_attach,
         capabilities = capabilities,
-        settings = M.settings
-    }
+        settings = M.settings,
+    })
 end
 
 return M

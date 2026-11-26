@@ -35,7 +35,6 @@ for _, mapping in ipairs(mappings) do
         pcall(vim.keymap.del, { "v", "x", "s" }, mapping.lhs)
     end
 end
-
 -- navigation
 -- nxomap("h", "h", opts)
 vim.keymap.set({ "n", "x", "o" }, "n", "j", opts)

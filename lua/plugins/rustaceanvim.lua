@@ -37,6 +37,7 @@ vim.g.rustaceanvim = {
     server = {
         -- standalone file support
         -- setting it to false may improve startup time
+        cmd = { "lspmux", "client" },
         standalone = false,
         on_attach = on_attach,
         settings = r.settings,

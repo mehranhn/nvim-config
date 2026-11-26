@@ -26,7 +26,7 @@ neotree.setup({
                 ["f"] = "none",
                 ["F"] = "fuzzy_finder",
                 ["o"] = "open_with_window_picker",
-                ["<cr>"] = "open_with_window_picker",
+                ["<cr>"] = "open",
                 ["oc"] = "none",
                 ["od"] = "none",
                 ["og"] = "none",
@@ -63,7 +63,7 @@ neotree.setup({
         window = {
             mappings = {
                 ["o"] = "open_with_window_picker",
-                ["<cr>"] = "open_with_window_picker",
+                ["<cr>"] = "open",
                 ["oc"] = "none",
                 ["od"] = "none",
                 ["om"] = "none",
@@ -89,7 +89,7 @@ neotree.setup({
             position = "float",
             mappings = {
                 ["o"] = "open_with_window_picker",
-                ["<cr>"] = "open_with_window_picker",
+                ["<cr>"] = "open",
                 ["oc"] = "none",
                 ["od"] = "none",
                 ["om"] = "none",
